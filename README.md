@@ -112,13 +112,4 @@ resources/
 routes/web.php          # All routes
 ```
 
-## Credits
-
-This site is based on [Alvalens-porto-2-nextJs](https://github.com/Alvalens/Alvalens-porto-2-nextJs) by Alvalen Shafelbilyunazra, released under GPL-3.0, and ported to Laravel.
-
-## License
-
-This project is licensed under the GPL-3.0 License. See the [LICENSE](LICENSE) file for details.
-
-Copyright (C) 2025 Alvalen Shafelbilyunazra (original work)
 Copyright (C) 2025 Nizzami Ramdhan (modifications)
