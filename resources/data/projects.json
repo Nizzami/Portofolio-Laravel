@@ -1,0 +1,165 @@
+{
+  "Projects": [
+    {
+      "show": true,
+      "title": "AI Arraudy Digital",
+      "desc": [
+        "AI Arraudy Digital is a multi-agent \"AI company\" workspace. A central Virtual Office acts as the control plane: an AI Managing Director takes instructions from the CEO, breaks them into action plans and subtasks, routes work to the right division, tracks progress, and compiles executive reports.",
+        "Seven divisions (Business, Creative, Technology, Data, Sales, Customer Success, and Finance) run as independent services that talk to each other only through versioned APIs with a shared task contract. The CEO dashboard is a 3D office built with React Three Fiber on top of the open-source Claw3D project."
+      ],
+      "year": "2026",
+      "preview": "",
+      "code": "",
+      "thumbnail": "/image/projects/ai-arraudy-digital/placeholder-1.webp",
+      "images": [
+        "/image/projects/ai-arraudy-digital/placeholder-1.webp",
+        "/image/projects/ai-arraudy-digital/placeholder-2.webp",
+        "/image/projects/ai-arraudy-digital/placeholder-3.webp"
+      ],
+      "tech": [
+        "Next.js",
+        "React Three Fiber",
+        "Three.js",
+        "Python",
+        "FastAPI",
+        "Claude API",
+        "Multi-Agent Systems"
+      ],
+      "slug": "ai-arraudy-digital",
+      "category": [
+        1,
+        2
+      ]
+    },
+    {
+      "show": true,
+      "title": "Arraudy AI Studio",
+      "desc": [
+        "Arraudy AI Studio is a 3D isometric virtual office where a team of AI agents handles Instagram content production end to end: trend and audience research, content strategy, art direction, graphic design, video production, copywriting, content planning, performance analysis, and quality control, with a manager and a finance specialist that tracks AI model costs and token usage.",
+        "Each agent has its own desk, schedule, and daily report, and the office animates through the working day. It is built on the free \"Kantor AI 3D\" template by Maliki Saputra, extended with my own agent roster, content workflows, and an Express backend that serves reports and calls the Gemini API."
+      ],
+      "year": "2026",
+      "preview": "",
+      "code": "",
+      "thumbnail": "/image/projects/arraudy-ai-studio/placeholder-1.webp",
+      "images": [
+        "/image/projects/arraudy-ai-studio/placeholder-1.webp"
+      ],
+      "tech": [
+        "React",
+        "TypeScript",
+        "Three.js",
+        "Vite",
+        "Express",
+        "Gemini API"
+      ],
+      "slug": "arraudy-ai-studio",
+      "category": [
+        1,
+        2
+      ]
+    },
+    {
+      "show": true,
+      "title": "My Office",
+      "desc": [
+        "My Office turns Claude Code sessions into characters in a 3D office: each session walks to the library to read files, types at its desk while editing, and visits the server room to run commands. It also monitors RAM per session and forgotten dev servers.",
+        "This is my self-hosted fork of the open-source My Office project by khanh020905, which I set up and maintain for my own AI-assisted development workflow, including dependency updates and protection for local secrets."
+      ],
+      "year": "2026",
+      "preview": "",
+      "code": "",
+      "thumbnail": "/image/projects/my-office/placeholder-1.webp",
+      "images": [
+        "/image/projects/my-office/placeholder-1.webp"
+      ],
+      "tech": [
+        "Next.js",
+        "Three.js",
+        "Node.js",
+        "Claude Code"
+      ],
+      "slug": "my-office",
+      "category": [
+        9
+      ]
+    },
+    {
+      "show": true,
+      "title": "FinTrack",
+      "desc": [
+        "FinTrack is a personal finance tracking app. It manages bank accounts, wallets, cash, and savings; records income, expenses, and transfers; and shows a dashboard with balances, cash flow, and investment value.",
+        "It includes a Smart Budget per category, an investment tracker (purchases, sales, dividends, and portfolio performance), financial goals with progress tracking, periodic reports, budget recommendations, and backup, restore, and reset of app data."
+      ],
+      "year": "2026",
+      "preview": "",
+      "code": "https://github.com/Nizzami/FinTrack",
+      "thumbnail": "/image/projects/fintrack/placeholder-1.webp",
+      "images": [
+        "/image/projects/fintrack/placeholder-1.webp"
+      ],
+      "tech": [
+        "Laravel 12",
+        "PHP",
+        "MySQL",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "slug": "fintrack",
+      "category": [
+        1
+      ]
+    },
+    {
+      "show": true,
+      "title": "Tasty Food",
+      "desc": [
+        "A company profile website for the Tasty Food brand, with home, about, news, gallery, and contact pages.",
+        "Includes an authenticated admin dashboard to create, edit, and delete news articles and gallery items, so the content can be managed without touching code."
+      ],
+      "year": "2026",
+      "preview": "",
+      "code": "https://github.com/Nizzami/web-tasty-food",
+      "thumbnail": "/image/projects/tasty-food/placeholder-1.webp",
+      "images": [
+        "/image/projects/tasty-food/placeholder-1.webp"
+      ],
+      "tech": [
+        "Laravel 12",
+        "PHP",
+        "Blade",
+        "Tailwind CSS",
+        "MySQL"
+      ],
+      "slug": "tasty-food",
+      "category": [
+        1
+      ]
+    },
+    {
+      "show": true,
+      "title": "Website Layanan Desa",
+      "desc": [
+        "A village public service website that lets residents access village government services online: village profile, news, online letter requests (such as certificates and proof of domicile), public complaints, feedback, and service queues.",
+        "Includes registration and login for residents, notifications, and an admin dashboard to manage content, resident data, and incoming requests."
+      ],
+      "year": "2025",
+      "preview": "",
+      "code": "https://github.com/Nizzami/WebsiteDesa",
+      "thumbnail": "/image/projects/website-desa/placeholder-1.webp",
+      "images": [
+        "/image/projects/website-desa/placeholder-1.webp"
+      ],
+      "tech": [
+        "Laravel 10",
+        "PHP",
+        "Blade",
+        "MySQL"
+      ],
+      "slug": "website-desa",
+      "category": [
+        1
+      ]
+    }
+  ]
+}
